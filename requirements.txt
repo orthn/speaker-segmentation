@@ -1,7 +1,21 @@
---extra-index-url https://download.pytorch.org/whl/cu126
+# Python 3.13
 
+# Machine Learning
 torch==2.6.0
+tensorflow==2.21.0
+keras==3.15.1
+
+# Audio Processing
 librosa==0.11.0
-matplotlib==3.10.1
-numpy==1.26.4
+
+# Numerical Computing
+numpy==2.5.5
+
+# Evaluation
 scikit-learn==1.6.1
+
+# Visualization
+matplotlib==3.10.1
+
+# Jupyter
+ipykernel==7.4.0
