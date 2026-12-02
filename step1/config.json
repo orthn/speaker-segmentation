@@ -1,0 +1,13 @@
+{
+    "audio_path": "../speech-noise-dataset/clean_speech/3.wav",
+    "model_path": "model/vad_model.keras",
+    "seed": 42,
+    "sample_rate": 16000,
+    "hop_length": 160,
+    "n_fft": 400,
+    "n_mels": 40,
+    "chunk_frames": 200,
+    "threshold": 0.5,
+    "plot": true,
+    "play_audio": true
+}
