@@ -19,3 +19,4 @@ matplotlib==3.10.1
 
 # Jupyter
 ipykernel==7.4.0
+keras-nightly
