@@ -1,5 +1,5 @@
 {
-    "dataset_path": "../dataset",
+    "dataset_path": "dataset",
     "audio_path": "../speech-noise-dataset/clean_speech/3.wav",
     "model_path": "model/vad_model.keras",
     "seed": 42,
@@ -15,5 +15,10 @@
     "shuffle_buffer": 256,
     "prefetch_batches": 2,
     "play_audio": true,
-    "classification_threshold": 0.5
+
+    "classification_threshold": 0.45,
+    "neg_threshold": 0.30,
+    "min_speech_duration_ms": 150,
+    "min_silence_duration_ms": 250,
+    "speech_pad_ms": 100
 }
